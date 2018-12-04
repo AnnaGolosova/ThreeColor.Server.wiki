@@ -1,14 +1,14 @@
 # API Documentation
 
 ## Test
-* GET **api/Test/LastNumber** - returns number of last test;
+* GET **api/Test/LastNumber** - returns new testing number;
 * GET **api/Test/{id}** - returns info about test by Id;
 * GET **api/Test/All/{includeDeleted}** - returns info about all tests. IncludeDeleted = {true, false}. It's unrequired parameter;
 * POST **api/Test/Add** - add new test;
 * PUT **api/Test/Update** - update test by testId from model in the request body.
 
 ## Points
-*  GET **api/Point/{testId}/{includeDeleted}** - returns points by testId. IncludeDeleted = {true, false}. It's unrequired parameter; 
+*  GET **api/Point/{testId}/{includeDeleted}** - returns points by testId. IncludeDeleted = {true, false}. If IncludeDeleted = true, 
 * POST **api/Point/Add** - add new point  by testId from model in the request body; 
 * PUT **api/Point/Update** - update point by pointId from model in the request body.
 
