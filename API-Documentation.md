@@ -15,6 +15,6 @@
 ## Results
 * GET **api/Result/All** - returns all results;
 * GET **api/Result/{testId}** - returns results by testId;
-* POST **api/Result/Add** - 
-* GET **api/Result/Last** - returns results by last testingNumber
-* GET **api/Result/AverageTime/{testId}** - returns average time by testId or if testId isn't provided average time by all results
+* POST **api/Result/Add** - add new result by pointId from model in the request body
+* GET **api/Result/Last** - returns results by last testingNumber;
+* GET **api/Result/AverageTime/{testId}** - returns average time by testId or if testId isn't provided average time by all results.
