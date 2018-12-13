@@ -8,6 +8,7 @@
 * PUT **api/Test/Update** - update test by testId from model in the request body.
 
 ## Points
+*  GET **api/Point/All** - returns all point, 
 *  GET **api/Point/{testId}/{includeDeleted}** - returns points by testId. IncludeDeleted = {true, false}. If IncludeDeleted = true, 
 * POST **api/Point/Add** - add new point  by testId from model in the request body; 
 * PUT **api/Point/Update** - update point by pointId from model in the request body.
